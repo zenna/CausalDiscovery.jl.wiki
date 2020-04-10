@@ -13,8 +13,9 @@ Type Systems, Type Inference, andPolymorphism
 https://cseweb.ucsd.edu/~dstefan/cse130-winter17/book/ch06.pdf
 - High level intro to type inference
 
-Type Systems, Type Inference, andPolymorphism - FranÁois Pottier and Didier RÈmy
-http://gallium.inria.fr/~fpottier/publis/emlti-final.pdf
+[Type Systems, Type Inference, andPolymorphism - FranÁois Pottier and Didier RÈmy](http://gallium.inria.fr/~fpottier/publis/emlti-final.pdf)
 - More detailed intro to ML style inference
 
 ## Type Directed Program Synthesis 
+[Synthesizing data structure transformations from input-output examples](https://dl.acm.org/doi/pdf/10.1145/2813885.2737977)
+- Synthesis (not probabilistic infernece) of Programs using types to help
