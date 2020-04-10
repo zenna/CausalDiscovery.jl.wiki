@@ -8,4 +8,13 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.408.3500&rep=rep1&type=
 Other RJMCMC Papers
 https://www.dropbox.com/sh/fr461zxxrgrm6fr/AACfJCT1ljrpH4UVGeVtPhO4a?dl=0
 
-## Type Directed Inference
+## Type Inference
+Type Systems, Type Inference, andPolymorphism
+https://cseweb.ucsd.edu/~dstefan/cse130-winter17/book/ch06.pdf
+- High level intro to type inference
+
+Type Systems, Type Inference, andPolymorphism - FranÁois Pottier and Didier RÈmy
+http://gallium.inria.fr/~fpottier/publis/emlti-final.pdf
+- More detailed intro to ML style inference
+
+## Type Directed Program Synthesis 
